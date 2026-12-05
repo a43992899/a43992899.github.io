@@ -1,0 +1,131 @@
+{
+  "updated_at": "December 5, 2026",
+  "scholar": {
+    "source": "Google Scholar",
+    "profile_url": "https://scholar.google.com/citations?user=Qd_hX1cAAAAJ",
+    "updated_at": "November 29, 2026",
+    "citations": 10478,
+    "h_index": 31,
+    "i10_index": 51,
+    "observed_at": "2026-11-29T20:03:43+08:00"
+  },
+  "github": {
+    "yue": {
+      "repo": "multimodal-art-projection/YuE",
+      "stars": 13882,
+      "stars_display": "13.8k+",
+      "updated_at": "December 5, 2026",
+      "observed_at": "2026-12-05T20:05:53+08:00"
+    }
+  },
+  "publications": {
+    "mmmu": {
+      "citations": 3473
+    },
+    "anygpt": {
+      "citations": 375
+    },
+    "rq_rag": {
+      "citations": 376
+    },
+    "cmmmu": {
+      "citations": 96
+    },
+    "coig": {
+      "citations": 53
+    },
+    "mert": {
+      "citations": 552
+    },
+    "marble": {
+      "citations": 102
+    },
+    "clamp2": {
+      "citations": 30
+    },
+    "speech_ssl_music": {
+      "citations": 18
+    },
+    "lyricwhiz": {
+      "citations": 55
+    },
+    "chatmusician": {
+      "citations": 184
+    },
+    "composerx": {
+      "citations": 80
+    },
+    "mupt": {
+      "citations": 54
+    },
+    "deid_vc": {
+      "citations": 18
+    },
+    "qwen3_omni": {
+      "citations": 1895
+    },
+    "qwen35_omni": {
+      "citations": 436
+    },
+    "kimi_audio": {
+      "citations": 328
+    },
+    "supergpqa": {
+      "citations": 305
+    },
+    "spark_tts": {
+      "citations": 250
+    },
+    "mmar": {
+      "citations": 197
+    },
+    "foundation_models_music": {
+      "citations": 96
+    },
+    "coig_cqia": {
+      "citations": 64
+    },
+    "omnibench": {
+      "citations": 139
+    },
+    "yue": {
+      "citations": 126
+    },
+    "audiox": {
+      "citations": 112
+    },
+    "audio_omni": {
+      "citations": 17
+    },
+    "vidmuse": {
+      "citations": 85
+    },
+    "uniss": {
+      "citations": 9
+    },
+    "songformer": {
+      "citations": 31
+    },
+    "voices_of_civilizations": {
+      "citations": 2
+    },
+    "map_neo": {
+      "citations": 77
+    },
+    "map_music2vec": {
+      "citations": 53
+    },
+    "clamp3": {
+      "citations": 81
+    },
+    "songeval": {
+      "citations": 76
+    },
+    "editing_music": {
+      "citations": 29
+    }
+  },
+  "update_errors": [
+    "Google Scholar update timed out after 180s"
+  ]
+}
